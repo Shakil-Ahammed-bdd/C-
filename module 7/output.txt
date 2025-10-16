@@ -1,0 +1,3 @@
+shakil 2 90
+soniya 4 85
+mariya 5 80
